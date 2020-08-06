@@ -1,0 +1,2 @@
+- [Jam Page](https://itch.io/jam/metroidvania-month-9)
+- [Discord](https://discord.gg/EZsk6T2)
