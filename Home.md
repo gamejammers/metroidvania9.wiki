@@ -5,6 +5,9 @@
 - [[Soapy's Ideas]]
 - [[Willow's Ideas]]
 
+### Decisions
+- We will be doing 3d
+
 ### Gameplay Pillars
 *What makes a metroidvania?*
 - Open world
