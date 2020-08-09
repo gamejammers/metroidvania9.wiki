@@ -47,9 +47,9 @@ A list of abilities and a description for how they can be used to unlock new are
 ## Combos
 
 ### Cross a room with a pile of crates without touching the ground.
-  - **Sprint **towards a ledge
+  - **Sprint** towards a ledge
   - Jump
-  - **Midair dash **towards pile of crates
+  - **Midair dash** towards pile of crates
   - **Telekenesis** a crate towards you
   - **wall jump** off the crate mid air to bring you into range of a support beam
   - **hookwire** a support beam to pull yourself towards it
