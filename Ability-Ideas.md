@@ -50,9 +50,9 @@ A list of abilities and a description for how they can be used to unlock new are
   - **Sprint **towards a ledge
   - Jump
   - **Midair dash **towards pile of crates
-  - **Telekenesis**va crate towards you
+  - **Telekenesis** a crate towards you
   - **wall jump** off the crate mid air to bring you into range of a support beam
-  - **hookwire**va support beam to pull yourself towards it
+  - **hookwire** a support beam to pull yourself towards it
   - **balance beam** to stand on the support
   - Jump and **glide** onto the ledge on the other side of the room.
 
@@ -66,9 +66,9 @@ A list of abilities and a description for how they can be used to unlock new are
 
 ### Hookwire onto a zipline
 
-### Use warp grenade to teleport high into the air, then use glide to reach a destination
+### Use **warp grenade** to teleport high into the air, then use **glide** to reach a destination
 
 ### Use concussion sweep and blink to traverse a room.
   - **Concusson sweep** an enemy, pushing them away from you
-  - Activate **blink **on them while they are mid air to appear behind them
+  - Activate **blink** on them while they are mid air to appear behind them
 
