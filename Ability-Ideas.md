@@ -54,7 +54,12 @@ A list of abilities and a description for how they can be used to unlock new are
   - Pass through enemies and certain obstacles.
   - Cannot change directions while phasing is active.
   - Will die if phasing ends and you are colliding with an object.
-
+- Armor
+  - Can protect against environmental damage.
+    - Radiation
+    - Acid
+    - Heat
+    - Etc
 
 ## Combos
 
