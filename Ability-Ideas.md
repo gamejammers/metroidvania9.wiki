@@ -42,6 +42,18 @@ A list of abilities and a description for how they can be used to unlock new are
    - Can use hookwire to pull you towards them
 - Concussion Sweep
    - Adds a burst of concussive force to a sword swing pushing things away from you
+- Water Run
+  - Ability to run on water
+- Pogo Jump
+  - Add extra height / distance / speed when jumping off enemies.
+- Closing Strike
+  - A sword slash that pulls you towards your enemy.  Can be used in air as an additional distance burst.
+- Vorpal Strike
+  - A sword slash that pulls other things towards you.  Can be used like telekenesis.
+- Phasing
+  - Pass through enemies and certain obstacles.
+  - Cannot change directions while phasing is active.
+  - Will die if phasing ends and you are colliding with an object.
 
 
 ## Combos
